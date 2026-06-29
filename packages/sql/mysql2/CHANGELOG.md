@@ -1,5 +1,12 @@
 # @effect/sql-mysql2
 
+## 4.0.0-beta.93
+
+### Patch Changes
+
+- Updated dependencies [[`6c58167`](https://github.com/Effect-TS/effect-smol/commit/6c5816746eaf91d2a3c7c899c5720809fa230ae3), [`e11cccc`](https://github.com/Effect-TS/effect-smol/commit/e11cccc7d5fe631abccc7d6e3bd296938de0fa2e)]:
+  - effect@4.0.0-beta.93
+
 ## 4.0.0-beta.92
 
 ### Patch Changes
